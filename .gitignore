@@ -1,0 +1,42 @@
+uv run streamlit run src/dashboard/app.py
+
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Ambientes virtuais e cache do uv
+.venv/
+.uv/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dados brutos do UCI e banco SQLite local
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.db
+data/processed/*.db-journal
+data/processed/*.db-wal
+data/processed/*.db-shm
+
+# Modelos treinados e artefatos binários
+models/*.joblib
+models/*.pkl
+*.joblib
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Arquivos de ambiente, editores e sistema operacional
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

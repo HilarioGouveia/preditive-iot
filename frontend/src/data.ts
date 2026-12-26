@@ -1,0 +1,7 @@
+export type Scenario = { id:string; label:string; temperature:number; humidity:number; light:number; co2:number; pir_motion:0|1; scheduled_class:0|1; predicted_occupancy:0|1; occupancy_probability:number; hvac_action:string; relay_on:boolean; hvac_mode:'ACTIVE_ON'|'ECO_OFF'; timestamp:string }
+export const scenarios: Scenario[] = [
+  { id:'heat',label:'Pico de calor',temperature:31.4,humidity:68,light:710,co2:1120,pir_motion:1,scheduled_class:1,predicted_occupancy:1,occupancy_probability:.96,hvac_action:'MANTER / RESFRIAR',relay_on:true,hvac_mode:'ACTIVE_ON',timestamp:'Agora · demonstração' },
+  { id:'class',label:'Aula normal',temperature:23.8,humidity:52,light:540,co2:680,pir_motion:1,scheduled_class:1,predicted_occupancy:1,occupancy_probability:.91,hvac_action:'MANTER / CONFORTO',relay_on:true,hvac_mode:'ACTIVE_ON',timestamp:'Agora · demonstração' },
+  { id:'quiet',label:'Aula sem movimento',temperature:22.7,humidity:49,light:390,co2:520,pir_motion:0,scheduled_class:1,predicted_occupancy:1,occupancy_probability:.64,hvac_action:'MANTER / AULA AGENDADA',relay_on:true,hvac_mode:'ACTIVE_ON',timestamp:'Agora · demonstração' },
+  { id:'empty',label:'Sala vazia',temperature:21.2,humidity:44,light:85,co2:430,pir_motion:0,scheduled_class:0,predicted_occupancy:0,occupancy_probability:.08,hvac_action:'ECO / DESLIGAR AC',relay_on:false,hvac_mode:'ECO_OFF',timestamp:'Agora · demonstração' },
+]
